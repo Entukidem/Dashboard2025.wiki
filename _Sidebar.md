@@ -1,7 +1,12 @@
-# 🏡 Base
+#Base
 - [[Home]]
-- [[Data Strategies]]
+- [[Data Update Strategies]]
 
-# 💻 DataSources
+#DataSources
 - [[Datasources]]
-- 📰 [[Bleeping Computer]]
+- [[Knowbe4]]
+- [[Defender]]
+- [[BleepingComputer]]
+- [[Netspi]]
+- [Salesforce]]
+- [[Absolute]]
